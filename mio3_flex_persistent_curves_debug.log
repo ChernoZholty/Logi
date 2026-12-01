@@ -1,80 +1,146 @@
-[2026-12-01T10:16:26] REGISTER HANDLERS
-[2026-12-01T10:16:26] STALE HANDLE DISPLAY RECOVERY ERROR
-Traceback (most recent call last):
-  File "C:\Users\Пользователь\AppData\Roaming\Blender Foundation\Blender\5.3\extensions\user_default\mio3_flex_persistent_curves\core.py", line 1123, in _recover_stale_native_handle_visibility
-    for obj in bpy.data.objects
-               ^^^^^^^^^^^^^^^^
-AttributeError: '_RestrictData' object has no attribute 'objects'
-
-[2026-12-01T10:16:26] VIEWPORT COLOR OVERLAY REGISTERED
-[2026-12-01T10:16:26] LOAD RESTORE: restored=0, unresolved=0
-[2026-12-01T10:16:31] MESH REBIND: 'Bang mesh_Flex.001' rebound=0 vertices=207 recovered_edges=194 unresolved_splines=[]
-[2026-12-01T10:16:31] SYNC: 'Bang mesh_Flex.001' splines_evaluated=13/13, verts=207, handles_changed=False, mesh_changed=True
-[2026-12-01T10:16:32] VIEWPORT COLOR OVERLAY DRAW OK (EDIT MODE ONLY; SELECTED/UNSELECTED/WELD COLORS; WORLD-SCALE MARKERS; PER-CONTROLLER-ONLY HANDLE HIDE)
-[2026-12-01T10:16:33] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:33] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:33] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:33] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:33] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:33] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:33] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:33] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:33] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:33] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:33] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:33] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:33] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:33] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:33] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:33] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:33] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:33] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:33] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:39] MESH REBIND: 'Bang mesh_Flex.001' rebound=3 vertices=196 recovered_edges=8 unresolved_splines=[]
-[2026-12-01T10:16:39] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=False, mesh_changed=True
-[2026-12-01T10:16:43] MESH REBIND: 'Bang mesh_Flex.001' rebound=0 vertices=207 recovered_edges=194 unresolved_splines=[]
-[2026-12-01T10:16:43] SYNC: 'Bang mesh_Flex.001' splines_evaluated=13/13, verts=207, handles_changed=False, mesh_changed=True
-[2026-12-01T10:16:46] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:46] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:46] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:46] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:46] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:46] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:46] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:46] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:46] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:46] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:46] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:46] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:47] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:47] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:47] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:47] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:47] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:47] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:47] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:47] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:47] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:47] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:47] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:47] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:47] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:47] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:47] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:47] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:47] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:47] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:47] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:47] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:47] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:47] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:47] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:47] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:47] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:48] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:16:53] MESH REBIND: 'Bang mesh_Flex.001' rebound=3 vertices=196 recovered_edges=8 unresolved_splines=[]
-[2026-12-01T10:16:53] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=False, mesh_changed=True
-[2026-12-01T10:17:01] MESH REBIND: 'Bang mesh_Flex.001' rebound=0 vertices=196 recovered_edges=8 unresolved_splines=[]
-[2026-12-01T10:17:01] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
-[2026-12-01T10:17:23] MESH REBIND: 'Bang mesh_Flex.001' rebound=3 vertices=196 recovered_edges=8 unresolved_splines=[]
-[2026-12-01T10:17:23] SYNC: 'Bang mesh_Flex.001' splines_evaluated=13/13, verts=196, handles_changed=False, mesh_changed=True
+[2026-12-01T10:21:03] REGISTER HANDLERS
+[2026-12-01T10:21:03] VIEWPORT COLOR OVERLAY REGISTERED
+[2026-12-01T10:21:03] LOAD RESTORE: restored=0, unresolved=0
+[2026-12-01T10:21:04] VIEWPORT COLOR OVERLAY DRAW OK (EDIT MODE ONLY; SELECTED/UNSELECTED/WELD COLORS; WORLD-SCALE MARKERS; PER-CONTROLLER-ONLY HANDLE HIDE)
+[2026-12-01T10:21:07] MESH REBIND: 'Bang mesh_Flex.001' rebound=0 vertices=207 recovered_edges=194 unresolved_splines=[]
+[2026-12-01T10:21:07] SYNC: 'Bang mesh_Flex.001' splines_evaluated=13/13, verts=207, handles_changed=False, mesh_changed=True
+[2026-12-01T10:21:10] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=37, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:10] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=37, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:10] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=37, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:10] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=37, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:10] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=37, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:10] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=37, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:10] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=37, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:10] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=37, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:10] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=37, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:10] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=37, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:10] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=37, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:10] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=37, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:10] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=37, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:10] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=37, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:10] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=37, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:10] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=37, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:16] MESH REBIND: 'Bang mesh_Flex.001' rebound=3 vertices=196 recovered_edges=8 unresolved_splines=[]
+[2026-12-01T10:21:16] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=37, handles_changed=False, mesh_changed=True
+[2026-12-01T10:21:24] MESH REBIND: 'Bang mesh_Flex.001' rebound=0 vertices=196 recovered_edges=0 unresolved_splines=[]
+[2026-12-01T10:21:26] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=37, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:26] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=37, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:26] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=37, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:26] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=37, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:26] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=37, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:26] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=37, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:26] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=37, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:26] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=37, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:26] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=37, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:26] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=37, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:26] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=37, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:26] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=37, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:26] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=37, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:26] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=36, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:26] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=36, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:26] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=36, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:26] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=36, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:26] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=36, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:26] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=36, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:26] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=36, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:26] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=36, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:26] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=36, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:26] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=36, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:26] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=36, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:26] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=36, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:26] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=36, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:26] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=36, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:27] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=36, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:27] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=36, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:27] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=36, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:27] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=36, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:27] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=6, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:27] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=6, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:27] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=6, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:27] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=6, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:27] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=6, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:27] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=6, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:27] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=6, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:27] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=6, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:27] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=6, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:27] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=6, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:27] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=6, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:27] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=6, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:27] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=6, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:27] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=6, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:27] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=6, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:27] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=6, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:27] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=6, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:27] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=6, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:27] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=6, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:27] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=6, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:27] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=6, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:27] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=6, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:28] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=6, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:28] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:28] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:28] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:28] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:28] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:28] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:28] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:28] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:28] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:28] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:28] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:28] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=6, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:28] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=6, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:28] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=6, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:28] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=6, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:29] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=6, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:29] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=6, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:29] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=6, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:29] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=6, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:29] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=6, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:29] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=6, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:29] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:29] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:29] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:29] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:29] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:29] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:29] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:29] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:29] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:29] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:29] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:29] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:29] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:30] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=36, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:30] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=36, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:30] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=36, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:30] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=36, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:30] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=36, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:30] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=36, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:30] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=36, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:30] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=36, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:30] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=36, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:30] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=36, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:30] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=36, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:30] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=36, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:30] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=36, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:30] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=36, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:30] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=36, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:30] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=36, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:30] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=36, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:37] MESH REBIND: 'Bang mesh_Flex.001' rebound=0 vertices=196 recovered_edges=0 unresolved_splines=[]
+[2026-12-01T10:21:37] SYNC: 'Bang mesh_Flex.001' splines_evaluated=2/13, verts=36, handles_changed=False, mesh_changed=True
+[2026-12-01T10:21:43] MESH REBIND: 'Bang mesh_Flex.001' rebound=0 vertices=196 recovered_edges=0 unresolved_splines=[]
+[2026-12-01T10:21:43] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
+[2026-12-01T10:21:49] MESH REBIND: 'Bang mesh_Flex.001' rebound=0 vertices=196 recovered_edges=0 unresolved_splines=[]
+[2026-12-01T10:21:49] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=False, mesh_changed=True
+[2026-12-01T10:21:55] MESH REBIND: 'Bang mesh_Flex.001' rebound=0 vertices=196 recovered_edges=0 unresolved_splines=[]
+[2026-12-01T10:21:55] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=6, handles_changed=True, mesh_changed=True
+[2026-12-01T10:22:01] MESH REBIND: 'Bang mesh_Flex.001' rebound=0 vertices=196 recovered_edges=0 unresolved_splines=[]
+[2026-12-01T10:22:01] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=6, handles_changed=False, mesh_changed=True
+[2026-12-01T10:22:55] MESH REBIND: 'Bang mesh_Flex.001' rebound=0 vertices=196 recovered_edges=0 unresolved_splines=[]
+[2026-12-01T10:22:55] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=True, mesh_changed=True
+[2026-12-01T10:23:02] MESH REBIND: 'Bang mesh_Flex.001' rebound=0 vertices=196 recovered_edges=0 unresolved_splines=[]
+[2026-12-01T10:23:02] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=30, handles_changed=False, mesh_changed=True
+[2026-12-01T10:23:11] MESH REBIND: 'Bang mesh_Flex.001' rebound=0 vertices=196 recovered_edges=0 unresolved_splines=[]
+[2026-12-01T10:23:11] SYNC: 'Bang mesh_Flex.001' splines_evaluated=1/13, verts=6, handles_changed=True, mesh_changed=True
