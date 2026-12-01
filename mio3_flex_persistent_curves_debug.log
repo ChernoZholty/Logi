@@ -1,0 +1,719 @@
+Mio3 Flex Persistent Curves diagnostic log
+Blender: 5.3.0
+Addon version: 1.1.19
+
+[2026-12-01T08:33:50] DEBUG LOG ENABLED FROM ADD-ON PREFERENCES
+[2026-12-01T08:33:59] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:33:59] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:33:59] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:33:59] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:33:59] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:33:59] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:33:59] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:33:59] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:33:59] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:33:59] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:33:59] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:33:59] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:33:59] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:33:59] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:33:59] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:33:59] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:33:59] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:33:59] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:33:59] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:33:59] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:33:59] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:33:59] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:33:59] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:33:59] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:33:59] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:33:59] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:33:59] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:33:59] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:33:59] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:33:59] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:33:59] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:33:59] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:33:59] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:33:59] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:33:59] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:00] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:00] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:00] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:00] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:00] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:00] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:00] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:00] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:00] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:00] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:00] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:00] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:00] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:00] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:00] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:00] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:00] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:00] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:00] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:00] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:00] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:00] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:00] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:00] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:00] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:00] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:34:01] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:01] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:01] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:01] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:01] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:01] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:01] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:01] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:01] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:01] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:01] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:01] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:01] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:01] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:01] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:01] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:01] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:01] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:01] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:01] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:01] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:01] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:01] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:01] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:01] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:01] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:01] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:01] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:01] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:01] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:01] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:01] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:01] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:01] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:01] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:01] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:01] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:01] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:01] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:01] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:01] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:01] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:01] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:01] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:01] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:01] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:01] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:01] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:01] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:01] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:01] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:01] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:01] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:01] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:01] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:01] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:01] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:01] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:01] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:01] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:01] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:01] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:01] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:01] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:01] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:01] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:01] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:01] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:01] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:01] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:01] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:01] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:01] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:01] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:01] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:01] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:01] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:01] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:01] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:01] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:01] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:02] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:02] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:02] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:02] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:02] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:02] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:02] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:02] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:02] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:02] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:02] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:02] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:02] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:02] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:02] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:02] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:02] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:34:02] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:02] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:34:02] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:02] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:02] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:02] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:02] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:02] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:02] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:02] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:02] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:02] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:02] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:02] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:02] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:02] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:02] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:02] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:02] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:02] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:02] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:02] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:02] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:02] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:02] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:02] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:02] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:02] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:02] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:02] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:02] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:02] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:02] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:02] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:02] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:02] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:02] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:02] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:02] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:02] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:02] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:02] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:02] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:02] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:02] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:02] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:02] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:02] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:02] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:02] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:02] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:02] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:02] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:02] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:02] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:02] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:02] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:02] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:02] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:02] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:02] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:02] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:02] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:02] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:03] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:03] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:03] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:03] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:03] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:03] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:03] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:03] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:03] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:03] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:03] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:03] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:03] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:03] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:03] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:03] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:03] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:03] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:03] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:03] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:03] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:03] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:03] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:03] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:34:03] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:03] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:34:03] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:03] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=5, roundness=1.2000
+[2026-12-01T08:34:03] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:03] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:03] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=5, roundness=1.2000
+[2026-12-01T08:34:03] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:03] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:03] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=5, roundness=1.2000
+[2026-12-01T08:34:03] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:03] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:03] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=5, roundness=1.2000
+[2026-12-01T08:34:03] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:03] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:03] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=5, roundness=1.2000
+[2026-12-01T08:34:03] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:03] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:03] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=5, roundness=1.2000
+[2026-12-01T08:34:03] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:03] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:03] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=5, roundness=1.2000
+[2026-12-01T08:34:03] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:03] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:03] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=5, roundness=1.2000
+[2026-12-01T08:34:03] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:03] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:03] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=5, roundness=1.2000
+[2026-12-01T08:34:03] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:03] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:03] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=5, roundness=1.2000
+[2026-12-01T08:34:03] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:03] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:03] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=5, roundness=1.2000
+[2026-12-01T08:34:03] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:03] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:03] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=5, roundness=1.2000
+[2026-12-01T08:34:03] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:03] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:03] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=5, roundness=1.2000
+[2026-12-01T08:34:03] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:03] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:03] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=5, roundness=1.2000
+[2026-12-01T08:34:03] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:03] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:03] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=5, roundness=1.2000
+[2026-12-01T08:34:03] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:03] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:03] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=5, roundness=1.2000
+[2026-12-01T08:34:03] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:03] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:03] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=5, roundness=1.2000
+[2026-12-01T08:34:03] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:03] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:03] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=5, roundness=1.2000
+[2026-12-01T08:34:03] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:03] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:04] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=5, roundness=1.2000
+[2026-12-01T08:34:04] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:04] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:04] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=5, roundness=1.2000
+[2026-12-01T08:34:04] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:04] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:04] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=5, roundness=1.2000
+[2026-12-01T08:34:04] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:04] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:04] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=5, roundness=1.2000
+[2026-12-01T08:34:04] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:04] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:04] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=5, roundness=1.2000
+[2026-12-01T08:34:04] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:04] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:04] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=5, roundness=1.2000
+[2026-12-01T08:34:04] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:04] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:04] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=5, roundness=1.2000
+[2026-12-01T08:34:04] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:04] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:04] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=5, roundness=1.2000
+[2026-12-01T08:34:04] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:04] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:04] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=5, roundness=1.2000
+[2026-12-01T08:34:04] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:04] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:04] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=5, roundness=1.2000
+[2026-12-01T08:34:04] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:04] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:04] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=5, roundness=1.2000
+[2026-12-01T08:34:04] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:04] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:04] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=5, roundness=1.2000
+[2026-12-01T08:34:04] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:04] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:04] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:34:04] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:04] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:34:05] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:05] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:34:06] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:06] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:34:06] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:06] STRUCTURAL BREAK: controller='Bang mesh_Flex.001', reason=spline/binding count mismatch (splines=8, bindings=9). This often happens after F (Make Segment) joins or splits controller curves
+[2026-12-01T08:34:06] STRUCTURAL BREAK: controller='Bang mesh_Flex.001', reason=splines=8, bindings=9, no snapshot
+[2026-12-01T08:34:10] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:10] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:10] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:10] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:10] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:10] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:10] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:10] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:10] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:10] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:10] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:10] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:10] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:10] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:10] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:10] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:10] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:10] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:10] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:10] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:10] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:10] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:10] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:10] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:10] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:10] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:10] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:10] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:10] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:10] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:11] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:11] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:11] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:11] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:11] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:11] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:11] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:11] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:11] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:11] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:11] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:11] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:11] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:11] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:11] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:11] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:11] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:11] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:11] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:11] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:11] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:11] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:11] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:11] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:11] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:11] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:11] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:11] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:12] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:13] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:13] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:34:13] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:13] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:34:13] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:13] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:34:14] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:14] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:34:14] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:14] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:34:15] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:15] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:34:16] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:16] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:34:18] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:18] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:18] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:18] WELD: group=8562f141fc1e49d0a448f98485953ebc, members=2, controllers=1, center=(0.02042, -0.10380, 1.64103)
+[2026-12-01T08:34:18] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:18] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:34:19] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:19] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:34:19] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:19] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:34:20] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:20] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:34:20] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:20] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:20] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:20] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:20] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:20] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:20] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:20] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:20] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:20] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:20] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:20] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:20] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:20] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:20] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:20] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:20] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:20] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:20] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:20] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:20] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:20] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:20] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:20] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:20] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:20] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:20] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:20] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:20] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:20] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:20] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:20] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:20] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:20] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:20] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:20] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:20] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:20] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:20] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:20] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:20] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:20] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:20] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=4, roundness=1.2000
+[2026-12-01T08:34:20] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:20] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:20] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:20] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:34:22] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:22] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:34:22] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:22] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:34:22] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:22] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:22] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:22] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:22] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:22] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:22] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:22] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:22] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:22] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:22] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:22] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:22] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:22] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:22] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:22] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:22] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:22] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:22] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:22] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:22] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:22] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:22] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:22] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:22] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:22] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:22] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:22] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:22] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:22] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:22] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:22] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:22] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:22] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:22] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:22] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:23] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:23] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:23] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:23] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:23] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:23] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:23] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:23] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:23] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:23] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:23] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:23] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:23] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:23] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:23] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:23] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:23] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:23] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:23] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:23] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:23] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:23] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:23] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:23] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:23] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:23] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:23] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:23] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:23] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:23] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:23] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:23] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:23] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:23] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:23] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:23] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:23] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:23] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:23] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:23] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:23] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:23] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:23] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:23] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:23] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:23] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:23] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:34:24] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:24] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:34:24] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:24] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:24] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:24] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:24] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:24] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:24] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:24] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:24] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:24] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:24] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:24] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:24] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:24] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:24] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:24] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:24] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:24] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:24] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:24] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:24] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:24] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:24] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:24] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:24] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:24] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:24] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:24] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:24] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:24] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:24] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:24] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:24] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:24] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:24] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:24] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:24] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:24] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:24] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:24] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:24] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:24] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:24] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:24] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:24] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:24] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:24] HANDLES UPDATED: controller='Bang mesh_Flex.001', points=3, roundness=1.2000
+[2026-12-01T08:34:24] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=True, mesh_changed=True
+[2026-12-01T08:34:24] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:24] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:34:31] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:31] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:34:31] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:31] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:34:31] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:31] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:34:31] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:31] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:34:32] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:32] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:34:32] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:32] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:34:34] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:34] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:34:35] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:35] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:34:35] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:35] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:34:35] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:35] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:34:36] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:36] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:34:48] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:48] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:34:51] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:51] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:34:52] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:34:52] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:35:20] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:35:20] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:35:22] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:35:22] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:35:23] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:35:23] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:35:23] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:35:23] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:35:29] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:35:29] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:35:32] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:35:32] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:35:33] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:35:33] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:35:35] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:35:35] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:35:36] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:35:36] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:35:37] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:35:37] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
+[2026-12-01T08:35:40] DEPSGRAPH: changed controller='Bang mesh_Flex.001'
+[2026-12-01T08:35:40] SYNC OK: controller='Bang mesh_Flex.001', target='Bang mesh', splines=9, vertices_updated=130, segments=10, roundness=1.2000, handles_changed=False, mesh_changed=True
